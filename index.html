@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171321" />
+  <meta name="description" content="A little birthday surprise, made with love." />
+  <title>Happy Birthday, Undeee! ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./script.css" />
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
+  <script src="./index.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <main class="page-shell">
+    <div class="eyebrow"><span class="sparkle">✦</span> A LITTLE SURPRISE FOR YOU <span class="sparkle">✦</span></div>
+    <section class="birthday-card" aria-labelledby="birthday-title">
+      <div class="top-line"><span>14 DECEMBER</span><span class="heart">♥</span><span>MADE WITH LOVE</span></div>
+      <p class="intro">Today is all about you</p>
+      <h1 id="birthday-title">Happy Birthday,<br /><span>Undeee!</span></h1>
+      <p class="subtitle">May your day be as lovely, bright, and special as you are.</p>
+      <div class="cake-scene" aria-label="A birthday cake with a candle">
+        <div class="cake-glow"></div>
+        <div class="cake">
+          <div class="candle-wrap">
+            <div class="flame" id="flame" aria-hidden="true"><i></i></div>
+            <button class="candle" id="candle" type="button" aria-label="Blow out the birthday candle" title="Tap to blow out the candle"></button>
+          </div>
+          <div class="icing icing-top"></div>
+          <div class="cake-layer layer-top"><span class="drip drip-a"></span><span class="drip drip-b"></span><span class="drip drip-c"></span></div>
+          <div class="cake-layer layer-bottom"><span class="berry berry-a"></span><span class="berry berry-b"></span><span class="berry berry-c"></span></div>
+          <div class="cake-plate"></div>
+        </div>
+      </div>
+      <p class="wish" id="wish" aria-live="polite">Make a wish and tap the candle ✨</p>
+      <button class="wish-button" id="wishButton" type="button">Make a wish <span aria-hidden="true">♡</span></button>
+      <p class="footer-note">A small page for a big smile.</p>
+    </section>
+    <div class="bottom-note">✨ KEEP SMILING. KEEP SHINING. ✨</div>
+  </main>
+</body>
+</html>
